@@ -34,16 +34,6 @@ Start with Overview; use the top navigation or searchable Full Index for deeper 
 
 All operational inputs and model data are synthetic or explicitly proposed unless a published source is identified. Predictions are learning demonstrations, not independently validated Stanford estimates. No automatic donor-record merges, gift approvals or financial releases are authorized. Candidate career figures are self-reported and separately identified; campaign scale supported is not personal fundraising credit. Staffing and budget authority must be confirmed with Stanford.
 
-## Repository files
-
-- `index.html` — self-contained interactive executive hub (inline CSS/JavaScript).
-- `career-profile.html` — role-tailored interactive professional profile, linked to `index.html`.
-- `README.md` — this guide.
-- `SMOKE_TEST.md` — browser test scope and results for this package.
-
-## GitHub Pages deployment
-
-Place these four files in the same folder at the configured Pages publishing source (for example, the root of `main`). In GitHub, open Settings → Pages and select the intended branch and folder. Preserve the exact filenames and case. The career profile uses a relative URL to `index.html`. No build step, package install, API key or server-side database is required. External official source links require internet access. Verify the deployed home page and career profile after publishing; local tests are not proof of deployment.
 
 ## Data and confidentiality
 
